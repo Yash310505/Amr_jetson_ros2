@@ -2,6 +2,8 @@
 
 Consolidated ROS 2 workspace for migration from Raspberry Pi to NVIDIA Jetson Orin Nano 8GB.
 
+**Team project. My contribution (Yash Chavan):** sourced and wired the motors, encoders, LiDAR and IMU, and set up the Raspberry Pi to Arduino serial link.
+
 ## Platform
 
 - Ubuntu 22.04
